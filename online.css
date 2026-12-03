@@ -307,3 +307,15 @@ body[data-fase="online"] .slide-aside .open-drawer.bridge-expansion-link .drawer
 #recorrido-online .slide-content > .takeaway { margin:11px 0 0; padding:10px 14px; border-left:3px solid #78adae; border-radius:0 12px 12px 0; background:linear-gradient(110deg,#e8f2f1,#f2f6f6); color:#40585c; font-family:Georgia,'Times New Roman',serif; font-style:italic; line-height:1.4; }
 #recorrido-online .slide-content > .takeaway strong { color:#176b6f; font-weight:700; }
 @media (min-width:851px) and (max-height:700px) { #recorrido-online .slide-content > .takeaway { margin-top:8px; padding:8px 11px; } }
+
+/* Acceso discreto al recurso oculto. */
+#editable .egg-trigger { all:unset; cursor:pointer; }
+#editable .egg-trigger:focus-visible { outline:2px solid #8b4720; outline-offset:3px; border-radius:2px; }
+.egg-dialog { position:fixed; inset:0; margin:auto; width:min(440px, calc(100% - 32px)); max-height:calc(100% - 32px); overflow:auto; border:0; border-radius:22px; padding:38px; background:#fffaf6; color:#253c49; box-shadow:0 20px 70px #142b3880; text-align:center; }
+.egg-dialog::backdrop { background:rgba(20,38,47,.65); }
+.egg-dialog .egg-close { position:absolute; top:12px; right:16px; border:0; background:transparent; color:#50636c; font-size:30px; cursor:pointer; }
+.egg-icon { display:inline-grid; place-items:center; width:52px; height:52px; border-radius:16px; background:#f9e3d2; color:#bf6031; font-size:30px; }
+.egg-dialog h2 { margin:16px 0 8px; font-size:2rem; }
+.egg-dialog p { line-height:1.55; }
+.egg-download { display:inline-block; margin:12px 0; padding:12px 18px; border-radius:10px; background:#a64e27; color:white; font-weight:700; text-decoration:none; }
+.egg-dialog small { display:block; color:#596b72; }

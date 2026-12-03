@@ -41,3 +41,9 @@ document.querySelectorAll('.copy').forEach(boton => boton.addEventListener('clic
   try { if(!navigator.clipboard || !window.isSecureContext) throw new Error('clipboard'); await navigator.clipboard.writeText(contenido); estado.textContent='Copiado.'; }
   catch { const seleccion=window.getSelection(); const rango=document.createRange(); rango.selectNodeContents(bloque.querySelector('pre')); seleccion.removeAllRanges(); seleccion.addRange(rango); estado.textContent='Texto seleccionado. Copia con Ctrl+C o el menú del navegador.'; }
 }));
+
+const eggDialog = document.querySelector('#easter-egg');
+const eggTrigger = document.querySelector('.egg-trigger');
+eggTrigger.addEventListener('click', () => eggDialog.showModal());
+eggDialog.querySelector('.egg-close').addEventListener('click', () => eggDialog.close());
+eggDialog.addEventListener('click', event => { if (event.target === eggDialog) eggDialog.close(); });
